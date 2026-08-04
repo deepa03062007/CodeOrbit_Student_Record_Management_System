@@ -1,0 +1,147 @@
+# 🎓 Student Record Management System (CLI)
+
+A simple and user-friendly **Command Line Interface (CLI)** application built using **Python** to manage student records efficiently. The application allows users to add, view, search, update, and delete student information, with all data securely stored in a **JSON file**.
+
+---
+
+## ✨ Features
+
+✅ Add New Student  
+✅ View All Students  
+✅ Search Student by Roll Number  
+✅ Update Student Details  
+✅ Delete Student Record  
+✅ Data Stored in JSON File  
+✅ Input Validation  
+✅ Menu-Driven Interface  
+✅ Beginner-Friendly Code with Comments
+
+---
+
+## 🛠️ Technologies Used
+
+- 🐍 Python 3
+- 📄 JSON (Data Storage)
+- 💻 Command Line Interface (CLI)
+
+---
+
+## 📂 Project Structure
+
+```text
+Student_Record_CLI/
+│
+├── main.py          # Main Python Program
+├── students.json    # Stores Student Records
+└── README.md        # Project Documentation
+```
+
+---
+
+## 🚀 How to Run
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/your-username/CodeOrbit_Student_Record_Management_System.git
+```
+
+### 2️⃣ Open the Project Folder
+
+```bash
+cd CodeOrbit_Student_Record_Management_System
+```
+
+### 3️⃣ Run the Program
+
+```bash
+python main.py
+```
+
+---
+
+## 📋 Menu Options
+
+```text
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Exit
+```
+
+---
+
+## 📸 Sample Output
+
+```text
+===================================
+ STUDENT RECORD MANAGEMENT SYSTEM
+===================================
+
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Exit
+```
+
+---
+
+## 💾 Data Storage
+
+All student records are stored in the **students.json** file.
+
+Example:
+
+```json
+[
+    {
+        "roll_no": "101",
+        "name": "Deepa",
+        "age": "19",
+        "course": "B.Tech AI & ML"
+    }
+]
+```
+
+---
+
+## 🎯 Learning Outcomes
+
+Through this project, I learned:
+
+- 📌 Python Functions
+- 📌 File Handling
+- 📌 JSON Data Management
+- 📌 Input Validation
+- 📌 Conditional Statements
+- 📌 Loops
+- 📌 Modular Programming
+- 📌 CRUD Operations (Create, Read, Update, Delete)
+
+---
+
+## 🌟 Future Improvements
+
+- 🔐 User Login Authentication
+- 🗄️ Database Integration (MySQL/SQLite)
+- 🖥️ Graphical User Interface (Tkinter)
+- 📊 Export Records to CSV or Excel
+- 🔍 Advanced Search & Filter
+
+---
+
+## 👩‍💻 Author
+
+**Deepa**
+
+B.Tech (Artificial Intelligence & Machine Learning)
+
+---
+
+## 📜 License
+
+This project is developed for learning purposes as part of the **CodeOrbit Tech Software Development Internship**. 🚀
